@@ -1,0 +1,20 @@
+{
+  "name": "teamcity_messages",
+  "package": "teamcity-messages",
+  "version": "1.0.0",
+  "title": "مكتبة teamcity_messages — مكتبة teamcity للغة APL للغة APL",
+  "description": "مكتبة teamcity للغة APL. كلمات عربية للغة APL تلف حزمة teamcity.",
+  "entry": "teamcity_messages_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "teamcity-messages"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "teamcity_messages"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-teamcity_messages"
+}
